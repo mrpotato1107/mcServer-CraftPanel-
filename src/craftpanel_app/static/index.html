@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0b1118">
+  <title>CraftPanel — Minecraft servers, made simple</title>
+  <link rel="icon" type="image/svg+xml" href="/static/favicon.svg">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div id="conn-banner" class="conn-banner hidden" role="status" aria-live="assertive"></div>
+  <div id="app" class="app-shell">
+    <aside id="sidebar" class="sidebar" aria-label="Servers and navigation">
+      <div class="sidebar-loading">
+        <span class="brand-logo">CP</span>
+        <span>CraftPanel</span>
+      </div>
+    </aside>
+    <main id="main" class="main" tabindex="-1">
+      <div class="boot-screen">
+        <div class="boot-mark">CP</div>
+        <div class="spinner" aria-hidden="true"></div>
+        <p>Waking up CraftPanel...</p>
+      </div>
+    </main>
+  </div>
+  <div id="modal-root"></div>
+  <div id="toast-root" class="toast-root" aria-live="polite" aria-atomic="false"></div>
+  <noscript>
+    <div class="noscript-card">CraftPanel's web panel needs JavaScript. You can still use the guided terminal menu by running <code>./craftpanel</code>.</div>
+  </noscript>
+  <script src="/static/app.js" defer></script>
+</body>
+</html>
